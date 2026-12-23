@@ -1,6 +1,6 @@
 # SCP: Evreni Özet Tanıtım Web Sitesi
 
-**Geliştirici:** [Adın Soyadın]  
+**Geliştirici:** Ahmet Yasin Saykı 
 **Ders:** Bilgisayar Mühendisliğine Giriş (2026)
 
 ## Proje Açıklaması
