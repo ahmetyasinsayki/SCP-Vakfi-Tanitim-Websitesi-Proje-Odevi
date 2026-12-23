@@ -149,3 +149,17 @@ footer {
     border-left: 1px solid #333333;
     border-right: 4px solid #ffffff;
 }
+.yazi-safe { color: #2ecc71; font-weight: bold; }
+.cizgi-safe { border-left-color: #2ecc71; }
+
+.yazi-euclid { color: #f1c40f; font-weight: bold; }
+.cizgi-euclid { border-left-color: #f1c40f; }
+
+.yazi-keter { color: #e74c3c; font-weight: bold; }
+.cizgi-keter { border-left-color: #e74c3c; }
+
+.yazi-thaumiel { color: #3498db; font-weight: bold; }
+.cizgi-thaumiel { border-left-color: #3498db; }
+
+.yazi-neutralized { color: #95a5a6; font-weight: bold; }
+.cizgi-neutralized { border-left-color: #95a5a6; }
